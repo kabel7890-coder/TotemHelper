@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "pl.totemhelper.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["HandledScreenAccessor", "MouseAccessor", "HeldItemRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
