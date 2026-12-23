@@ -9,12 +9,8 @@ jobs:
         with:
           java-version: '25'
           distribution: 'microsoft'
-      - run: |
-          unzip '*.zip'
-          cd totem-helper
-          chmod +x gradlew
-          ./gradlew build
+      - run: chmod +x gradlew && ./gradlew build
       - uses: actions/upload-artifact@v7
         with:
           name: totemhelper
-          path: totem-helper/build/libs/
+          path: build/libs/
